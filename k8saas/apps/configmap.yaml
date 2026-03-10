@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: restaurant-html
+  namespace: restaurant
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Patrick's Edge Bistro</title>
+    </head>
+    <body>
+      <h1>Patrick's Edge Bistro</h1>
+      <p>Fresh meals served from the edge.</p>
+      <h2>Menu</h2>
+      <ul>
+        <li>Edge Burger</li>
+        <li>GitOps Fries</li>
+        <li>Kyverno Shake</li>
+      </ul>
+      <button>Place Order</button>
+    </body>
+    </html>
